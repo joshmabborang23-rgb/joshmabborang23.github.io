@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sorry, My Love ❤️</title>
+<style>
+  body {
+    background: #fff0f5;
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #5a2a2a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+  }
+  .card {
+    background: white;
+    padding: 30px;
+    max-width: 500px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    text-align: center;
+    position: relative;
+  }
+  h1 {
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+    color: #d6336c;
+  }
+  p {
+    line-height: 1.6;
+    font-size: 1rem;
+  }
+  .hearts {
+    font-size: 1.4rem;
+    color: #ff4d6d;
+    margin: 10px 0;
+  }
+  button {
+    margin-top: 20px;
+    padding: 10px 18px;
+    background: #ff4d6d;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+  button:hover {
+    background: #d6336c;
+  }
+  .floating-heart {
+    position: absolute;
+    font-size: 1.5rem;
+    animation: float 4s infinite ease-in-out;
+    opacity: 0.7;
+  }
+  .floating-heart:nth-child(1) { top: 10px; left: 20px; animation-delay: 0s; }
+  .floating-heart:nth-child(2) { top: 40px; right: 25px; animation-delay: 1s; }
+  .floating-heart:nth-child(3) { bottom: 20px; left: 30px; animation-delay: 2s; }
+  @keyframes float {
+    0% { transform: translateY(0); opacity: 0.7; }
+    50% { transform: translateY(-10px); opacity: 1; }
+    100% { transform: translateY(0); opacity: 0.7; }
+  }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="floating-heart">❤️</div>
+    <div class="floating-heart">💖</div>
+    <div class="floating-heart">💕</div>
+    <h1>I'm Sorry, Love ❤️</h1>
+    <div class="hearts">💗 💓 💞</div>
+    <p>
+      I know I’ve made mistakes, and I can’t take them back… but please know that I’m not giving up on us.  
+      I still believe in our love, in what we have, and I’m willing to do whatever it takes to make things right.  
+      I want to learn, grow, and love you better every single day. Kasi mahal kita, sobra.  
+      Please give me the chance to prove that I can be better for you, for us.  
+      You’re my heart, my home, my always. ❤️
+    </p>
+    <button onclick="alert('I love you ❤️')">Forgive Me?</button>
+  </div>
+</body>
+</html>
